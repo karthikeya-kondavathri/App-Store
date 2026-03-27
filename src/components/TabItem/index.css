@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.tab-btn {
+  background: none;
+  border: none;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #7b8794;
+}
+
+.active-tab {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
